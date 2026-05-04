@@ -1,0 +1,138 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Eureka",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/eureka-server"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start API Gateway",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/api-gateway"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Product Catalog",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/product-catalog-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start User",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/user-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Order",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/order-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Payment",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/payment-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Storage",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/storage-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Recommendation",
+            "type": "shell",
+            "command": "mvn spring-boot:run",
+            "options": {
+                "cwd": "${workspaceFolder}/product-recommendation-service"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "Start Frontend",
+            "type": "shell",
+            "command": "npm run dev",
+            "options": {
+                "cwd": "${workspaceFolder}/frontend_web2"
+            },
+            "presentation": {
+                "group": "microservices",
+                "panel": "shared",
+                "clear": true
+            }
+        },
+        {
+            "label": "🚀 RUN ALL SERVICES (E-Commerce)",
+            "dependsOn": [
+                "Start Eureka",
+                "Start API Gateway",
+                "Start Product Catalog",
+                "Start User",
+                "Start Order",
+                "Start Payment",
+                "Start Storage",
+                "Start Recommendation",
+                "Start Frontend"
+            ],
+            "dependsOrder": "parallel",
+            "problemMatcher": []
+        }
+    ]
+}

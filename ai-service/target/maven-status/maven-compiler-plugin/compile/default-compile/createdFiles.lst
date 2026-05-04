@@ -1,0 +1,15 @@
+com\rainbowforest\aiservice\dto\GeminiResponse.class
+com\rainbowforest\aiservice\feign\ProductClient.class
+com\rainbowforest\aiservice\AiServiceApplication.class
+com\rainbowforest\aiservice\dto\GeminiRequest$Content.class
+com\rainbowforest\aiservice\dto\ChatRequest.class
+com\rainbowforest\aiservice\dto\GeminiResponse$Candidate.class
+com\rainbowforest\aiservice\service\GeminiService.class
+com\rainbowforest\aiservice\dto\GeminiRequest$Part.class
+com\rainbowforest\aiservice\controller\AiController.class
+com\rainbowforest\aiservice\dto\ProductDto.class
+com\rainbowforest\aiservice\dto\GeminiResponse$Part.class
+com\rainbowforest\aiservice\dto\GeminiResponse$Content.class
+com\rainbowforest\aiservice\service\ProductSearchAIService.class
+com\rainbowforest\aiservice\dto\ChatResponse.class
+com\rainbowforest\aiservice\dto\GeminiRequest.class

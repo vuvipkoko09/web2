@@ -1,0 +1,10 @@
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\service\ProductSearchAIService.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\controller\AiController.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\dto\ChatResponse.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\dto\GeminiResponse.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\dto\ProductDto.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\dto\GeminiRequest.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\feign\ProductClient.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\dto\ChatRequest.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\AiServiceApplication.java
+D:\web22\e-commerce-microservices-master\ai-service\src\main\java\com\rainbowforest\aiservice\service\GeminiService.java
